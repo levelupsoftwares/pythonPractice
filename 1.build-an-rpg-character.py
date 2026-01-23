@@ -28,3 +28,5 @@ def create_character(name, strength, intelligence,charisma):
 
 
 
+result = create_character("Ali", 2, 3,2)
+print(result)
